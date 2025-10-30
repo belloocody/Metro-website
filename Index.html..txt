@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Metro 24Hour Mobile Mechanics — Mobile Auto Repair</title>
+  <meta name="description" content="Metro 24Hour Mobile Mechanics — We bring the shop to you. Mobile auto repair, brakes, CV axles, diagnostics, and more. Available 24/7 in the Portland/Vancouver area." />
+  <meta name="theme-color" content="#1b4b72" />
+  <!-- Structured Data for local business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Metro 24Hour Mobile Mechanics",
+    "telephone": "+1-360-690-6769",
+    "email": "info@metro24hourmobile.com",
+    "description": "Mobile mechanic service — we come to you. 24 hour mobile repairs, diagnostics, brakes, axles, pumps, and more.",
+    "serviceArea": {
+      "@type": "Place",
+      "name": "Portland / Vancouver area"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --accent:#1b4b72;
+      --accent-2:#10659a;
+      --muted:#6b7280;
+      --card:#f8fafc;
+      --radius:10px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;color:#0f1724;line-height:1.45;background:linear-gradient(180deg,#f6fbff 0%, #ffffff 100%);}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;padding:22px 18px;border-bottom:4px solid rgba(255,255,255,0.06)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    .top-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{font-size:20px;margin:0}
+    .sub{opacity:.95;font-size:13px;margin-top:3px}
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{background:white;color:var(--accent);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.15);color:white}
+    main{padding:28px 18px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,#fff,#fbfdff);padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(15,23,36,0.06)}
+    h2{margin:0 0 10px 0;color:var(--accent)}
+    p.lead{color:var(--muted);margin:0 0 12px 0}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .feature{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 3px 10px rgba(13,18,24,0.03)}
+    .phone{font-size:18px;font-weight:700;color:var(--accent)}
+    .contact-card{background:linear-gradient(90deg,#fff,#f3fbff);padding:18px;border-radius:12px;border:1px solid rgba(16,101,154,0.06)}
+    .service-list{list-style:none;padding:0;margin:0}
+    .service-list li{padding:8px 0;border-bottom:1px dashed rgba(15,23,36,0.04)}
+    footer{padding:28px 18px;border-top:1px solid rgba(15,23,36,0.03);background:transparent}
+    .grid-2{display:grid;grid-template-columns:1fr 300px;gap:18px}
+    .small{font-size:13px;color:var(--muted)}
+    .badge{display:inline-block;background:rgba(27,75,114,0.08);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;background:white;margin-top:8px}
+    form button{background:var(--accent);color:white;padding:10px 12px;border-radius:8px;border:0;margin-top:8px}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top-row">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="6" width="20" height="12" rx="2" fill="white" opacity="0.12"/>
+            <path d="M4 10h16" stroke="white" stroke-opacity="0.9" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="7.5" cy="16.5" r="1.8" fill="white"/>
+            <circle cx="16.5" cy="16.5" r="1.8" fill="white"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Metro 24Hour Mobile Mechanics</h1>
+          <div class="sub">We bring the shop to you — 24/7 mobile auto repairs & diagnostics</div>
+        </div>
+      </div>
+
+      <div class="cta">
+        <a class="btn" href="tel:+13606906769">Call Now: (360) 690-6769</a>
+        <a class="btn secondary" href="mailto:info@metro24hourmobile.com">Email Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card" aria-labelledby="services-title">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <h2 id="services-title">Fast Mobile Mechanic — We Come To You</h2>
+            <p class="lead">On-site repairs, diagnostics, brake service, CV axles, water pumps, electrical troubleshooting, and emergency roadside assistance. Licensed, insured, and serving the Portland / Vancouver area.</p>
+            <p><strong class="phone">(360) 690-6769</strong> — Open 24 hours for urgent calls</p>
+          </div>
+          <div class="badge">Mobile Service</div>
+        </div>
+
+        <div class="features" aria-hidden="false">
+          <div class="feature">
+            <strong>Diagnostics & Check Engine</strong>
+            <div class="small">Professional OBD-II scanning, root cause repair plans.</div>
+          </div>
+          <div class="feature">
+            <strong>Brakes & Rotors</strong>
+            <div class="small">Pads, rotors, caliper replacement — brake safety checks.</div>
+          </div>
+          <div class="feature">
+            <strong>CV Axles & Suspension</strong>
+            <div class="small">Replace CV axles, boots, and suspension components on-site.</div>
+          </div>
+          <div class="feature">
+            <strong>Water Pumps & Cooling</strong>
+            <div class="small">Coolant flushes, water pump and thermostat replacement.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="contact-card" aria-label="Contact & Quick Quote">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <div class="small">Quick Contact</div>
+            <div style="margin-top:8px;font-weight:700;color:var(--accent)">(360) 690-6769</div>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">info@metro24hourmobile.com</div>
+          </div>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid rgba(16,101,154,0.06)">
+
+        <div class="small">Need an estimate? Fill this quick form and we'll email a repair estimate back.</div>
+        <form id="contactForm" onsubmit="return handleForm(event)" style="margin-top:10px">
+          <label class="small">Name</label>
+          <input id="name" required placeholder="Your name" />
+          <label class="small">Phone or Email</label>
+          <input id="contact" required placeholder="Phone or email" />
+          <label class="small">Vehicle & Issue (e.g. 2016 Chevy Malibu — brakes noise)</label>
+          <textarea id="message" rows="3" placeholder="Short description"></textarea>
+          <button type="submit">Send Estimate Request</button>
+        </form>
+
+        <div style="font-size:13px;color:var(--muted);margin-top:10px">Or call us 24/7: <a href="tel:+13606906769" style="color:var(--accent);text-decoration:none;font-weight:600">(360) 690-6769</a></div>
+      </aside>
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="grid-2">
+        <div class="hero-card">
+          <h3>Services & Pricing Examples</h3>
+          <ul class="service-list">
+            <li><strong>CV Axle Replacement</strong> — Parts + Labor</li>
+            <li><strong>Brake Pads & Rotor Service</strong> — Front/rear available</li>
+            <li><strong>Water Pump Replacement</strong> — OEM & aftermarket options</li>
+            <li><strong>Electrical / Window Switch</strong> — Diagnostics & replacement</li>
+            <li><strong>Full Diagnostics</strong> — OBD-II scanning and repair plan</li>
+          </ul>
+          <p class="small" style="margin-top:10px">All estimates subject to parts availability and additional findings. We use OEM and aftermarket parts depending on customer preference.</p>
+        </div>
+
+        <div class="hero-card">
+          <h3>Why Choose Metro 24Hour?</h3>
+          <ul style="padding-left:18px;margin-top:6px">
+            <li class="small">Mobile convenience — we come to home, work, or roadside</li>
+            <li class="small">24 hour availability for urgent repairs</li>
+            <li class="small">Transparent estimates & receipts</li>
+            <li class="small">Licensed technicians and clean workmanship</li>
+          </ul>
+          <div style="margin-top:12px">
+            <strong>Payments:</strong>
+            <div class="small">Cash, card, and digital payment accepted. Receipts provided.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="hero-card">
+        <h3>Customer Notes & Warranty</h3>
+        <p class="small">Workmanship warranty details will be provided on the invoice. Parts may carry their own manufacturer warranties. By signing an invoice, customer acknowledges satisfaction with performed services and that additional discoveries may result in additional costs — you will be notified before extra work begins.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div style="max-width:680px">
+        <strong>Metro 24Hour Mobile Mechanics</strong><br/>
+        <span class="small">We come to you — call (360) 690-6769 or email info@metro24hourmobile.com</span>
+      </div>
+      <div class="small">© <span id="year"></span> Metro 24Hour Mobile Mechanics — All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Fill current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple contact form: create mailto fallback
+    function handleForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contact').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Estimate Request from ' + name);
+      const body = encodeURIComponent('Name: ' + name + '\\nContact: ' + contact + '\\nVehicle / Issue:\\n' + message);
+      // Try to open user's email client via mailto
+      window.location.href = 'mailto:info@metro24hourmobile.com?subject='+subject+'&body='+body;
+      return false;
+    }
+  </script>
+</body>
+</html>
